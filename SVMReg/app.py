@@ -42,7 +42,7 @@ st.title("🏠 House Price Prediction using SVR")
 @st.cache_data
 
 def load_data():
-    df = pd.read_csv("SVMREG/Housing.csv")
+    df = pd.read_csv("SVMReg/Housing.csv")
     return df
 
 
